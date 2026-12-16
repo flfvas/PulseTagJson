@@ -1,0 +1,14 @@
+{
+"save_generation":"6",
+  "version":3,
+  "tags_generation":"6",
+  "tags":[
+    {"id":"finder-red","name":"重点备份","rgb":0xEF4444,"fav":1,"paths":["\\\\?\\D:\\HyperV\\4K_txt_hE_bianchenN_weNJIAN_ZHONGYAO.vhdx","\\\\?\\D:\\HyperV\\SHEJI_KU.vhdx"]},
+    {"id":"finder-orange","name":"Design review","rgb":0xF59E0B,"fav":2,"paths":[]},
+    {"id":"finder-green","name":"In progress","rgb":0x22C55E,"fav":3,"paths":[]},
+    {"id":"finder-yellow","name":"Pending","rgb":0xEAB308,"fav":4,"paths":[]},
+    {"id":"finder-purple","name":"Inspiration","rgb":0xA855F7,"fav":5,"paths":[]},
+    {"id":"finder-blue","name":"Reference","rgb":0x3B82F6,"fav":6,"paths":[]},
+    {"id":"finder-gray","name":"Archive","rgb":0x94A3B8,"fav":7,"paths":[]}
+  ]
+}
